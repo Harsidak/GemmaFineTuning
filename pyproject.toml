@@ -1,7 +1,7 @@
 [project]
 name = "gemma-fine-tuning"
 version = "0.1.0"
-description = "Gemma 4 Developer Agent fine-tuning and evaluation pipeline for Kaggle competition"
+description = "Bronze medal (top 9.4%, 671st of 7,142) in Kaggle's Gemma 4 Developer Agent competition. A pipeline to fine-tune Gemma 4 with LoRA on agent trajectories, evaluate it SWE-bench style, and package a declarative ADK submission. Includes swe-kit, a code locator with 70% top-3 file hit."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

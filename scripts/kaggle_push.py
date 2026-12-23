@@ -8,13 +8,13 @@
     uv run scripts/kaggle_push.py -tpu                           # E4B on a TPU VM (Tunix / JAX), full pipeline
     uv run scripts/kaggle_push.py -tpu --hours 4                 # whole notebook limited to 4 h (clock_hours)
     uv run scripts/kaggle_push.py -tpu --set probe=true          # 2-minute on-TPU check of the Tunix path, then stop
-    uv run scripts/kaggle_push.py -training --internet on        # this push with internet (live W&B charts; not on 4xL4)
+    uv run scripts/kaggle_push.py -tpu --internet on             # this push with internet (live W&B charts; not on 4xL4)
     uv run scripts/kaggle_push.py -tpu --set tune=true           # Optuna search on the TPU instead of a training run
-    uv run scripts/kaggle_push.py -training                      # push, wait for the run, download outputs + log
-    uv run scripts/kaggle_push.py -training --set dry_run=true   # RUN overrides baked into the pushed notebook
-    uv run scripts/kaggle_push.py -training --no-wait            # push and return
-    uv run scripts/kaggle_push.py -training -status              # one status check
-    uv run scripts/kaggle_push.py -training -output              # download outputs + log now
+    uv run scripts/kaggle_push.py -tpu                           # push, wait for the run, download outputs + log
+    uv run scripts/kaggle_push.py -tpu --set dry_run=true        # RUN overrides baked into the pushed notebook
+    uv run scripts/kaggle_push.py -tpu --no-wait                 # push and return
+    uv run scripts/kaggle_push.py -tpu -status                   # one status check
+    uv run scripts/kaggle_push.py -tpu -output                   # download outputs + log now
     uv run scripts/kaggle_push.py -tpu -output --publish-bundle  # ... and upload the checkpoint bundle as a dataset version
 
 Workflow: commit -> git push -> update the banwait13/gemmafinetuning dataset -> this script. The notebook imports the

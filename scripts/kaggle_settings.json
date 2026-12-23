@@ -5,7 +5,7 @@
   "repo_dataset": "banwait13/gemmafinetuning",
   "pipelines": {
     "training": {
-      "notebook": "kaggle/training_pipeline.ipynb",
+      "notebook": "kaggle/archive/training_pipeline.ipynb",
       "kernel_slug": "gemmafinetuning-training",
       "kernel_title": "GemmaFineTuning Training",
       "wheelhouses": [],
